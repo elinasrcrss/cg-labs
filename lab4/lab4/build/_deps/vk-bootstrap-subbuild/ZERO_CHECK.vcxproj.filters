@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vk-bootstrap-subbuild\CMakeFiles\d763bceee084a0f29159646e22c60bf4\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5B08C4E9-9E22-309D-B576-655BC0C2CBF2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

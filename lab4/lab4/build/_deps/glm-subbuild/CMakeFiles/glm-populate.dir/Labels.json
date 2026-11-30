@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/glm-populate"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/b29c3143ebc27884b580952a095c277e/glm-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/7a3d8e4a1862aa2d983fda8104a8f244/glm-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glm-subbuild/CMakeFiles/1b1f3eb63bc281c6fd65f8013edfeae8/glm-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glm-populate"
+		],
+		"name" : "glm-populate"
+	}
+}

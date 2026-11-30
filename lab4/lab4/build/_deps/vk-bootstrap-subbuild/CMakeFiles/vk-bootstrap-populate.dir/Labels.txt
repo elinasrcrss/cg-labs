@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/d763bceee084a0f29159646e22c60bf4/vk-bootstrap-populate.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/c19ec2808db56bf388251973c55e70df/vk-bootstrap-populate-complete.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-build.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-configure.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-download.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-install.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-mkdir.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-patch.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-test.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-update.rule

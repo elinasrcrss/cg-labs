@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vk-bootstrap-src\src\VkBootstrap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vk-bootstrap-src\src\VkBootstrap.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vk-bootstrap-src\src\VkBootstrapDispatch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vk-bootstrap-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{EAA232A2-D88D-3A05-88DB-A3F79CF1EF7E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9CB4B66F-7C56-346C-92C3-D9CFE2642EA3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\027a711371496d633297496261ea1368\vulkanmemoryallocator-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\0c80e34bd3780881945fb8a5e2bc46ae\vulkanmemoryallocator-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\5ab559570741d729978a334dd5f86523\vulkanmemoryallocator-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\vulkanmemoryallocator-subbuild\CMakeFiles\vulkanmemoryallocator-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{DDC4DBB9-2599-337C-8BE4-A929CA932870}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

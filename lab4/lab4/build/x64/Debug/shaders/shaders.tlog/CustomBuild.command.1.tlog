@@ -1,0 +1,48 @@
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\BUILD\CMAKEFILES\57A4E144D285DFFEAAB480EA2C8054A5\SHADER.FRAG.SPV.RULE
+setlocal
+C:\VulkanSDK\1.4.321.1\Bin\glslc.exe C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shader.frag -o C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shader.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\BUILD\CMAKEFILES\57A4E144D285DFFEAAB480EA2C8054A5\SHADER.VERT.SPV.RULE
+setlocal
+C:\VulkanSDK\1.4.321.1\Bin\glslc.exe C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shader.vert -o C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shader.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\BUILD\CMAKEFILES\57A4E144D285DFFEAAB480EA2C8054A5\SHADOW.VERT.SPV.RULE
+setlocal
+C:\VulkanSDK\1.4.321.1\Bin\glslc.exe C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shadow.vert -o C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/shaders/shadow.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\BUILD\CMAKEFILES\5298EDAF31AB0487E39983961F227E1C\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4 -BC:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build --check-stamp-file C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

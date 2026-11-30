@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/d763bceee084a0f29159646e22c60bf4/vk-bootstrap-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/c19ec2808db56bf388251973c55e70df/vk-bootstrap-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vk-bootstrap-subbuild/CMakeFiles/55834c90ef04739d011e3f295f84330a/vk-bootstrap-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vk-bootstrap-populate"
+		],
+		"name" : "vk-bootstrap-populate"
+	}
+}

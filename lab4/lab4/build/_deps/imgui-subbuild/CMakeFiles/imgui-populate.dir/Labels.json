@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/dce8d5984daf424c8817d474c1757034/imgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/9ab1f699074c50f8c6c8f33dd3af0d95/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/CMakeFiles/e2bf5a7c735d3a8b32c9dd9d537371f5/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

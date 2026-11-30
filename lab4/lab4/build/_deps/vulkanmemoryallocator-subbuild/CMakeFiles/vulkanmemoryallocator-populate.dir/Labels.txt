@@ -1,0 +1,14 @@
+# Target labels
+ vulkanmemoryallocator-populate
+# Source files and their labels
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/5ab559570741d729978a334dd5f86523/vulkanmemoryallocator-populate.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/0c80e34bd3780881945fb8a5e2bc46ae/vulkanmemoryallocator-populate-complete.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-build.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-configure.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-download.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-install.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-mkdir.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-patch.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-test.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/027a711371496d633297496261ea1368/vulkanmemoryallocator-populate-update.rule

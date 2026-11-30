@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\e2bf5a7c735d3a8b32c9dd9d537371f5\imgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\9ab1f699074c50f8c6c8f33dd3af0d95\imgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\dce8d5984daf424c8817d474c1757034\imgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Huawei\source\repos\cg-labs-clone\lab4\lab4\build\_deps\imgui-subbuild\CMakeFiles\imgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A36C2075-CF39-39B7-AA3C-F361FD718A7E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

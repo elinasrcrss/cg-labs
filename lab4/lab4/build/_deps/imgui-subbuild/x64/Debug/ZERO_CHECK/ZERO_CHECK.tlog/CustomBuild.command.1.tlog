@@ -1,0 +1,10 @@
+^C:\USERS\HUAWEI\SOURCE\REPOS\CG-LABS-CLONE\LAB4\LAB4\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\DCE8D5984DAF424C8817D474C1757034\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild -BC:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/imgui-subbuild/imgui-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/96e520162b27f8f17e32de5da0065ef3/glfw-populate.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/8f9962bc7255585c85a225e665872c56/glfw-populate-complete.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-build.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-configure.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-download.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-install.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-mkdir.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-patch.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-test.rule
+C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-update.rule

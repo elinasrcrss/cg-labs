@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/96e520162b27f8f17e32de5da0065ef3/glfw-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/8f9962bc7255585c85a225e665872c56/glfw-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Huawei/source/repos/cg-labs-clone/lab4/lab4/build/_deps/glfw-subbuild/CMakeFiles/081faeae36b146226d4b18c81c3f55d1/glfw-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glfw-populate"
+		],
+		"name" : "glfw-populate"
+	}
+}
